@@ -1,14 +1,60 @@
-# How-to-bind-array-collection-in-Blazor-chart
+# How to Bind Array Collection Values in Syncfusion Blazor Chart
 
-This article explains how to bind a array collection in Blazor Chart Component. The sample targets **.NET 10** (Blazor Web App with interactive server rendering) and uses the latest Syncfusion Blazor package version.
+## Overview
 
-**Binding array collection in Blazor chart**
+This sample demonstrates how to display array-based data in a Syncfusion [Blazor Chart](https://www.syncfusion.com/blazor-components/blazor-charts) component. The implementation uses a model that contains a `double[]` array and exposes a calculated property that returns a specific indexed value from that array.
 
-[Blazor Chart](https://www.syncfusion.com/blazor-components/blazor-charts) provide the support to bind the value from a array collection to the data points. We need to take the value from the array using the index and then the returned value is bound.
+This approach is useful when application data is stored in arrays or collections but chart series require a single numeric field for binding. The sample maps the calculated property to the chart series so that array elements can be rendered as chart points without restructuring the original data source.
 
-The below code example shows how to bind array collection in the Blazor chart.
+## Features
 
-**Home.razor** (`Components/Pages/Home.razor`)
+- **Array collection data binding** - Demonstrates how to bind array-based data collections directly to a Blazor Chart.
+- **Simple data source integration** - Uses arrays as the chart data source for quick and efficient chart population.
+- **Dynamic data visualization** - Renders chart series dynamically based on values provided in array collections.
+- **Category and value mapping** - Maps array data to chart axes for accurate data representation and visualization.
+- **Multiple data point support** - Displays and analyzes multiple records from array-based datasets within a single chart.
+- **Flexible data binding approach** - Demonstrates an alternative to complex models by using lightweight array collections.
+- **Efficient Chart rendering** - Simplifies chart configuration while maintaining rich visualization capabilities.
+- **Customizable Chart appearance** - Supports configuring axes, legends, titles, tooltips, and data labels alongside array-bound data.
+- **Syncfusion Chart integration** - Showcases data binding capabilities available in the Syncfusion Blazor Chart component.
+
+## Prerequisites
+
+* [.NET SDK 10.0](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) or later
+* [Visual Studio 2026](https://visualstudio.microsoft.com/downloads/) or [Visual Studio Code](https://code.visualstudio.com/)
+
+## How to run the project
+
+**Visual Studio 2026**:
+
+* Checkout this project to a location in your disk.
+* Open the project (`BlazorApp1.csproj`) file.
+* Restore the NuGet packages.
+* Run the project.
+
+**Visual Studio Code**:
+
+* Clone or download this repository.
+* Open the repository folder in Visual Studio Code.
+* Open the integrated terminal.
+* Ensure that you are in the repository root directory where the `BlazorApp1.csproj` file is located.
+* Restore the project dependencies:
+
+```bash
+dotnet restore
+```
+
+* Run the application:
+
+```bash
+dotnet run
+```
+
+Open the URL displayed in the terminal after the application starts.
+
+## Code example
+
+**Home.razor**:
 
 ```cshtml
 
@@ -55,9 +101,9 @@ The following screenshot illustrate the output of the above code snippet.
 
 ![Array value in Blazor chart](array-value-in-chart.png)
 
-**Conclusion**
+## Conclusion
 
-I hope you enjoyed learning how to bind value from array collection in Blazor Chart Component.
+We hope you enjoyed learning how to bind value from array collection in Blazor Chart component.
 
 You can refer to our [Blazor Chart feature tour](https://www.syncfusion.com/blazor-components/blazor-charts) page to know about its other groundbreaking feature representations and [documentation](https://blazor.syncfusion.com/documentation/chart/getting-started), and how to quickly get started for configuration specifications. You can also explore our [Blazor Chart example](https://blazor.syncfusion.com/demos/chart/line?theme=bootstrap5) to understand how to create and manipulate data.
 
